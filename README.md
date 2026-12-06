@@ -23,6 +23,7 @@
 ### 📂 Proyectos destacados
 | Proyecto | Qué es | Tecnologías |
 |---|---|---|
+| [ANNIE](https://github.com/Juniors17904/ANNIE-sistema-emocional) | Tesis UCV: sistema web que predice el riesgo de crisis emocional con Machine Learning (Random Forest y SVM) | Python, Flask, PostgreSQL |
 | [ControlDeNegocio](https://github.com/Juniors17904/ControlDeNegocio) | App Android de gestión para pequeños negocios, publicada en Google Play | Java |
 | [AppArend](https://github.com/Juniors17904/AppArend) | App Android que mide estructuras metálicas a partir de fotos | Java, SQLite |
 | [ValeQR](https://github.com/Juniors17904/ProyectoArq) · [ver demo](https://proyecto-arq-three.vercel.app) | App web instalable de vales de salida con QR para una empresa metalúrgica | JavaScript, PWA |
